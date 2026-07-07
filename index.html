@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile</title>
+  </head>
+  <body>
+    <h1>Profile Management</h1>
+    <h2>Add Profile</h2>
+    <input type="number" id="userId" placeholder="id">
+    <input type="text" id="userName" placeholder = "Add name">
+    <input type="number" id="userAge" placeholder="Add Age">
+    <button id="addData">Add</button>
+    <h2>Remove Profile</h2>
+<input type="number" id="removeIdInput" placeholder="Id">
+<button id="removeData">Remove Profile</button>
+
+    <h2>Profiles</h2>
+    <ul id="userList"></ul>
+    <p>Average Age: <span id="averageAge">0</span></p>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
